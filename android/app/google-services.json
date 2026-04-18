@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "2941483611",
+    "project_id": "davaolocalfoodspot",
+    "storage_bucket": "davaolocalfoodspot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2941483611:android:866a580deefd440ff69d7e",
+        "android_client_info": {
+          "package_name": "com.huloglab.davaolocalfoodspots"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2941483611-q0mqk8gcaqmb0mgg2kkkubjksn5508sp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.huloglab.davaolocalfoodspots",
+            "certificate_hash": "b0a27a0e47c89b826085b3ed36c161e041d15f3a"
+          }
+        },
+        {
+          "client_id": "2941483611-rb0gb2bl0po3j4ralvabad0u29l1h0b4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS99r5iF7TzBuBI5m__6lFogqSTtRYilQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2941483611-rb0gb2bl0po3j4ralvabad0u29l1h0b4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "2941483611-6bhq13v260iri7qgvbu6pa9fnah6kn5o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.huloglab.davaolocalfoodspotsmobile"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2941483611:android:a9b3fcd72534cd37f69d7e",
+        "android_client_info": {
+          "package_name": "com.huloglab.davaolocalfoodspotsmobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2941483611-qi5s2clfq3b76k31sk12pnvbo0konlos.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.huloglab.davaolocalfoodspotsmobile",
+            "certificate_hash": "b0a27a0e47c89b826085b3ed36c161e041d15f3a"
+          }
+        },
+        {
+          "client_id": "2941483611-rb0gb2bl0po3j4ralvabad0u29l1h0b4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS99r5iF7TzBuBI5m__6lFogqSTtRYilQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2941483611-rb0gb2bl0po3j4ralvabad0u29l1h0b4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "2941483611-6bhq13v260iri7qgvbu6pa9fnah6kn5o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.huloglab.davaolocalfoodspotsmobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
